@@ -1,0 +1,4 @@
+@use "tailwindcss";
+@plugin "daisyui" {
+  themes: fantasy --default, night --prefersdark;
+}

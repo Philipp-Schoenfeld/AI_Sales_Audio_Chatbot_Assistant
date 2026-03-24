@@ -1,0 +1,170 @@
+{
+  "home": {
+    "hero": {
+      "title": "Willkommen bei DaisyUI Komponenten",
+      "subtitle": "Entdecken Sie die schönen und funktionalen Komponenten, die Ihre Angular-Anwendung zum Leuchten bringen.",
+      "cta": "Loslegen"
+    },
+    "sections": {
+      "buttons": "Buttons",
+      "cards": "Karten",
+      "alerts": "Benachrichtigungen",
+      "badges": "Abzeichen",
+      "progress": "Fortschrittsbalken",
+      "tabs": "Registerkarten",
+      "forms": "Formularelemente",
+      "table": "Datentabellen",
+      "modal": "Modale Fenster",
+      "rating": "Bewertung"
+    },
+    "buttons": {
+      "primary": "Primär",
+      "secondary": "Sekundär",
+      "accent": "Akzent",
+      "neutral": "Neutral",
+      "ghost": "Geist",
+      "outline": "Umriss",
+      "disabled": "Deaktiviert",
+      "error": "Fehler",
+      "success": "Erfolg",
+      "warning": "Warnung"
+    },
+    "cards": {
+      "basic": {
+        "title": "Premium Schuhe",
+        "description": "Hochwertige Schuhe für den modernen Profi.",
+        "action": "Jetzt kaufen"
+      },
+      "actions": {
+        "title": "Interaktive Karte",
+        "description": "Diese Karte demonstriert verschiedene Aktionsbuttons und Interaktionen.",
+        "download": "Herunterladen"
+      },
+      "compact": {
+        "title": "Kompaktes Design",
+        "description": "Platzsparendes Kartenlayout.",
+        "action": "Anzeigen"
+      }
+    },
+    "alerts": {
+      "info": "Dies ist eine Informationsbenachrichtigung mit nützlichen Informationen.",
+      "success": "Ihre Aktion wurde erfolgreich abgeschlossen!",
+      "warning": "Bitte beachten Sie diese wichtige Warnung.",
+      "error": "Ein Fehler ist aufgetreten. Bitte versuchen Sie es erneut."
+    },
+    "badges": {
+      "primary": "Primär",
+      "secondary": "Sekundär",
+      "accent": "Akzent",
+      "neutral": "Neutral",
+      "ghost": "Geist",
+      "outline": "Umriss",
+      "large": "Groß",
+      "small": "Klein"
+    },
+    "progress": {
+      "default": "Fortschritt"
+    },
+    "tabs": {
+      "first": "Überblick",
+      "second": "Funktionen",
+      "third": "Einstellungen",
+      "content": {
+        "first": {
+          "title": "Überblick-Tab",
+          "description": "Diese Registerkarte bietet einen allgemeinen Überblick über die Anwendung und ihre Hauptfunktionen."
+        },
+        "second": {
+          "title": "Funktionen-Tab",
+          "description": "Entdecken Sie die detaillierten Funktionen und Möglichkeiten dieser Komponentenbibliothek."
+        },
+        "third": {
+          "title": "Einstellungen-Tab",
+          "description": "Konfigurieren Sie Ihre Einstellungen und passen Sie das Anwendungsverhalten an."
+        }
+      }
+    },
+    "forms": {
+      "input": {
+        "label": "Texteingabe",
+        "placeholder": "Geben Sie hier Ihren Text ein"
+      },
+      "select": {
+        "label": "Option auswählen",
+        "placeholder": "Wählen Sie eine Option",
+        "option1": "Erste Option",
+        "option2": "Zweite Option",
+        "option3": "Dritte Option"
+      },
+      "textarea": {
+        "label": "Textbereich",
+        "placeholder": "Geben Sie hier Ihre Nachricht ein"
+      },
+      "checkbox": {
+        "label": "Ich stimme den Geschäftsbedingungen zu"
+      },
+      "radio": {
+        "label": "Wählen Sie Ihre Präferenz",
+        "option1": "Option A",
+        "option2": "Option B"
+      },
+      "range": {
+        "label": "Bereichsschieber"
+      }
+    },
+    "table": {
+      "headers": {
+        "id": "ID",
+        "name": "Name",
+        "email": "E-Mail",
+        "role": "Rolle",
+        "actions": "Aktionen"
+      },
+      "actions": {
+        "edit": "Bearbeiten",
+        "delete": "Löschen"
+      }
+    },
+    "modal": {
+      "trigger": "Modal öffnen",
+      "title": "Modal-Dialog",
+      "content": "Dies ist ein Modal-Dialog, der DaisyUIs Modal-Komponente demonstriert. Sie können Modals für Bestätigungen, Formulare oder detaillierte Informationen verwenden.",
+      "close": "Schließen",
+      "confirm": "Bestätigen"
+    }
+  },
+  "Auth": {
+    "Login": "Einloggen",
+    "Register": "Registrieren",
+    "Email": "E-Mail",
+    "Username": "Benutzername",
+    "Password": "Passwort",
+    "RepeatPassword": "Passwort wiederholen",
+    "Or": "ODER",
+    "GoToLogin": "Zum Login",
+    "GoToRegistration": "Zur Registrierung",
+    "RememberMe": "Angemeldet bleiben",
+    "ForgotPassword": "Passwort vergessen?",
+    "SignInWithGoogle": "Mit Google einloggen",
+    "SignUpWithGoogle": "Mit Google registrieren",
+    "SignIn": "Einloggen", 
+    "SignUp": "Registrieren",
+    "AlreadyHaveAccount": "Hast du bereits einen Account?",
+    "DontHaveAccount": "Hast du keinen Account? Registriere dich",
+    "OrContinueWith": "ODER mit",
+    "Placeholder": {
+      "Email": "E-Mail eingeben",
+      "Username": "Benutzername eingeben",
+      "Password": "Passwort eingeben",
+      "RepeatPassword": "Passwort wiederholen"
+    },
+    "Error": {
+      "InvalidCredentials": "Ungültige Anmeldeinformationen.",
+      "LoginError": "Beim Einloggen ist ein Fehler aufgetreten. Bitte versuche es später erneut.",
+      "Password": "Das Passwort muss mindestens 6 Zeichen lang sein.",
+      "PasswordsDontMatch": "Die Passwörter stimmen nicht überein.",
+      "Email": "Bitte gib eine gültige E-Mail-Adresse ein.",
+      "UsernameRequired": "Ein Benutzername ist erforderlich."
+    }
+  }
+}

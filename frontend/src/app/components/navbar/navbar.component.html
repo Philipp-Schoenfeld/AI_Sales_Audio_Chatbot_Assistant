@@ -1,0 +1,89 @@
+<div class="navbar bg-base-100 shadow-lg">
+  <div class="navbar-start">
+    <div class="dropdown lg:hidden">
+      <label tabindex="0" class="btn btn-ghost btn-circle">
+        <fa-icon [icon]="faBars" class="text-xl"></fa-icon>
+      </label>
+      <ul
+        tabindex="0"
+        class="dropdown-content menu p-2 shadow bg-base-100 rounded-box w-52 mt-3"
+      >
+        <li><a routerLink="/" routerLinkActive="active">Home</a></li>
+        <li><a routerLink="/page-1" routerLinkActive="active">Page 1</a></li>
+        <li><a routerLink="/page-2" routerLinkActive="active">Page 2</a></li>
+        <li><a routerLink="/page-3" routerLinkActive="active">Page 3</a></li>
+        @if (isAuthenticated) {
+          <li>
+            <a routerLink="/secret-page-1" routerLinkActive="active"
+              >Secret Page 1</a
+            >
+          </li>
+        }
+        <li class="menu-title pt-2">
+          <span>Settings</span>
+        </li>
+        <li>
+          <button (click)="toggleLanguage()">
+            <fa-icon [icon]="faLanguage" class="mr-2"></fa-icon>
+            {{ currentLanguage }}
+          </button>
+        </li>
+        <li>
+          <button (click)="toggleDarkMode()">
+            <fa-icon
+              [icon]="isDarkMode ? faSun : faMoon"
+              class="mr-2"
+            ></fa-icon>
+            {{ isDarkMode ? "Light Mode" : "Dark Mode" }}
+          </button>
+        </li>
+      </ul>
+    </div>
+    <div class="flex items-center space-x-2">
+      <a routerLink="/" class="flex items-center">
+        <img src="img/logo.png" alt="Logo" class="h-16" />
+      </a>
+    </div>
+  </div>
+
+  <div class="navbar-center hidden lg:flex">
+    <a routerLink="/page-1" routerLinkActive="active" class="btn btn-ghost mx-1"
+      >Page 1</a
+    >
+    <a routerLink="/page-2" routerLinkActive="active" class="btn btn-ghost mx-1"
+      >Page 2</a
+    >
+    <a routerLink="/page-3" routerLinkActive="active" class="btn btn-ghost mx-1"
+      >Page 3</a
+    >
+    @if (isAuthenticated) {
+      <a
+        routerLink="/secret-page-1"
+        routerLinkActive="active"
+        class="btn btn-ghost mx-1"
+        >Secret Page 1</a
+      >
+    }
+  </div>
+
+  <div class="navbar-end">
+    <div class="hidden lg:flex items-center space-x-2">
+      <button class="btn btn-ghost px-3" (click)="toggleLanguage()">
+        <div class="flex items-center space-x-1">
+          <fa-icon [icon]="faLanguage" class="text-lg"></fa-icon>
+          <span class="text-sm font-semibold">{{ currentLanguage }}</span>
+        </div>
+      </button>
+      <button class="btn btn-ghost btn-circle" (click)="toggleDarkMode()">
+        <fa-icon [icon]="isDarkMode ? faSun : faMoon" class="text-lg"></fa-icon>
+      </button>
+      <div class="border-l h-6 mx-2 border-gray-300 dark:border-gray-600"></div>
+    </div>
+    @if (!isAuthenticated) {
+      <a routerLink="/login" class="btn btn-primary mx-1">Login</a>
+      <a routerLink="/register" class="btn btn-primary mx-1">Register</a>
+    } @else {
+      <button (click)="logout()" class="btn btn-ghost mx-1">Logout</button>
+    }
+  </div>
+</div>

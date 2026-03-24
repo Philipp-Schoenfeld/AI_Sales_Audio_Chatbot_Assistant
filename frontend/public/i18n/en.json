@@ -1,0 +1,170 @@
+{
+  "home": {
+    "hero": {
+      "title": "Welcome to DaisyUI Components",
+      "subtitle": "Explore the beautiful and functional components that make your Angular application shine.",
+      "cta": "Get Started"
+    },
+    "sections": {
+      "buttons": "Buttons",
+      "cards": "Cards",
+      "alerts": "Alerts",
+      "badges": "Badges",
+      "progress": "Progress Bars",
+      "tabs": "Tabs",
+      "forms": "Form Elements",
+      "table": "Data Tables",
+      "modal": "Modals",
+      "rating": "Rating"
+    },
+    "buttons": {
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "accent": "Accent",
+      "neutral": "Neutral",
+      "ghost": "Ghost",
+      "outline": "Outline",
+      "disabled": "Disabled",
+      "error": "Error",
+      "success": "Success",
+      "warning": "Warning"
+    },
+    "cards": {
+      "basic": {
+        "title": "Premium Shoes",
+        "description": "High-quality footwear for the modern professional.",
+        "action": "Buy Now"
+      },
+      "actions": {
+        "title": "Interactive Card",
+        "description": "This card demonstrates various action buttons and interactions.",
+        "download": "Download"
+      },
+      "compact": {
+        "title": "Compact Design",
+        "description": "Space-efficient card layout.",
+        "action": "View"
+      }
+    },
+    "alerts": {
+      "info": "This is an informational alert with useful information.",
+      "success": "Your action was completed successfully!",
+      "warning": "Please pay attention to this important warning.",
+      "error": "An error occurred. Please try again."
+    },
+    "badges": {
+      "primary": "Primary",
+      "secondary": "Secondary",
+      "accent": "Accent",
+      "neutral": "Neutral",
+      "ghost": "Ghost",
+      "outline": "Outline",
+      "large": "Large",
+      "small": "Small"
+    },
+    "progress": {
+      "default": "Progress"
+    },
+    "tabs": {
+      "first": "Overview",
+      "second": "Features",
+      "third": "Settings",
+      "content": {
+        "first": {
+          "title": "Overview Tab",
+          "description": "This tab provides a general overview of the application and its main features."
+        },
+        "second": {
+          "title": "Features Tab",
+          "description": "Explore the detailed features and capabilities of this component library."
+        },
+        "third": {
+          "title": "Settings Tab",
+          "description": "Configure your preferences and customize the application behavior."
+        }
+      }
+    },
+    "forms": {
+      "input": {
+        "label": "Text Input",
+        "placeholder": "Enter your text here"
+      },
+      "select": {
+        "label": "Select Option",
+        "placeholder": "Choose an option",
+        "option1": "First Option",
+        "option2": "Second Option",
+        "option3": "Third Option"
+      },
+      "textarea": {
+        "label": "Textarea",
+        "placeholder": "Enter your message here"
+      },
+      "checkbox": {
+        "label": "I agree to the terms and conditions"
+      },
+      "radio": {
+        "label": "Choose your preference",
+        "option1": "Option A",
+        "option2": "Option B"
+      },
+      "range": {
+        "label": "Range Slider"
+      }
+    },
+    "table": {
+      "headers": {
+        "id": "ID",
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "actions": "Actions"
+      },
+      "actions": {
+        "edit": "Edit",
+        "delete": "Delete"
+      }
+    },
+    "modal": {
+      "trigger": "Open Modal",
+      "title": "Modal Dialog",
+      "content": "This is a modal dialog demonstrating DaisyUI's modal component. You can use modals for confirmations, forms, or detailed information.",
+      "close": "Close",
+      "confirm": "Confirm"
+    }
+  },
+  "Auth": {
+    "Login": "Login",
+    "Register": "Register",
+    "Email": "Email",
+    "Username": "Username",
+    "Password": "Password",
+    "RepeatPassword": "Repeat Password",
+    "Or": "OR",
+    "GoToLogin": "Go to Login",
+    "GoToRegistration": "Register Now!",
+    "RememberMe": "Remember Me",
+    "ForgotPassword": "Forgot Password?",
+    "SignInWithGoogle": "Sign in with Google",
+    "SignUpWithGoogle": "Sign up with Google",
+    "SignIn": "Sign In", 
+    "SignUp": "Sign Up",
+    "AlreadyHaveAccount": "Already have an account?",
+    "DontHaveAccount": "Don't have an account? Register",
+    "OrContinueWith": "OR continue with",
+    "Placeholder": {
+      "Email": "Enter your email address",
+      "Username": "Give yourself a Username",
+      "Password": "Enter your Password",
+      "RepeatPassword": "Repeat your Password"
+    },
+    "Error": {
+      "InvalidCredentials": "Invalid credentials.",
+      "LoginError": "An error occurred while logging in. Please try again later.",
+      "Password": "Your Password must be at least 6 characters long.",  
+      "PasswordsDontMatch": "Passwords do not match.",
+      "Email": "Please enter a valid email address.",
+      "UsernameRequired": "A Username is required."
+    }
+  }
+}

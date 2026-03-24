@@ -1,0 +1,213 @@
+<div class="grid grid-cols-12 min-h-screen bg-base-200">
+  <!-- Left side - Branding/Illustration -->
+  <div
+    class="hidden xl:flex xl:col-span-6 flex-col items-center justify-center p-10 pl-46"
+  >
+    <div class="text-7xl font-bold text-primary mb-8 ml-8">
+      Angular Template
+    </div>
+    <p class="text-2xl mb-12 ml-8">Create your account today</p>
+    <img
+      src="img/AI_and_Dev_fantasy.png"
+      alt="Illustration"
+      class="max-w-2xl ml-8"
+    />
+  </div>
+
+  <!-- Right side - Register Form -->
+  <div
+    class="col-span-12 xl:col-span-6 flex items-center justify-center p-4 md:p-8 xl:pl-4"
+  >
+    <div class="card w-full max-w-md bg-base-100 shadow-xl">
+      <div class="card-body">
+        <div class="text-center mb-6">
+          <h2 class="text-2xl font-bold text-primary">
+            {{ "Auth.Register" | translate }}
+          </h2>
+        </div>
+
+        <form (ngSubmit)="register()" #registerForm="ngForm">
+          <div class="form-control w-full">
+            <label class="label">
+              <span class="label-text">{{ "Auth.Email" | translate }}</span>
+            </label>
+            <input
+              type="email"
+              [(ngModel)]="email"
+              name="email"
+              #emailInput="ngModel"
+              placeholder="{{ 'Auth.Placeholder.Email' | translate }}"
+              class="input input-bordered w-full"
+              [class.input-error]="emailInput.invalid && emailInput.touched"
+              required
+              email
+            />
+            <label
+              *ngIf="emailInput.invalid && emailInput.touched"
+              class="label"
+            >
+              <span class="label-text-alt text-error">
+                <ng-container *ngIf="emailInput.errors?.['required']"
+                  >Email is required</ng-container
+                >
+                <ng-container *ngIf="emailInput.errors?.['email']"
+                  >Please enter a valid email address</ng-container
+                >
+              </span>
+            </label>
+          </div>
+
+          <div class="form-control w-full mt-4">
+            <label class="label">
+              <span class="label-text">{{ "Auth.Username" | translate }}</span>
+            </label>
+            <input
+              type="text"
+              [(ngModel)]="username"
+              name="username"
+              #usernameInput="ngModel"
+              placeholder="{{ 'Auth.Placeholder.Username' | translate }}"
+              class="input input-bordered w-full"
+              [class.input-error]="
+                usernameInput.invalid && usernameInput.touched
+              "
+              required
+            />
+            <label
+              *ngIf="usernameInput.invalid && usernameInput.touched"
+              class="label"
+            >
+              <span class="label-text-alt text-error"
+                >Username is required</span
+              >
+            </label>
+          </div>
+
+          <div class="form-control w-full mt-4">
+            <label class="label">
+              <span class="label-text">{{ "Auth.Password" | translate }}</span>
+            </label>
+            <div class="relative">
+              <input
+                [type]="showPassword ? 'text' : 'password'"
+                [(ngModel)]="password"
+                name="password"
+                #passwordInput="ngModel"
+                placeholder="{{ 'Auth.Placeholder.Password' | translate }}"
+                class="input input-bordered w-full pr-10"
+                [class.input-error]="
+                  passwordInput.invalid && passwordInput.touched
+                "
+                required
+                minlength="8"
+              />
+              <button
+                type="button"
+                class="absolute inset-y-0 right-0 flex items-center px-3 text-gray-500 hover:text-primary"
+                (click)="showPassword = !showPassword"
+              >
+                <fa-icon [icon]="showPassword ? faEyeSlash : faEye"></fa-icon>
+              </button>
+            </div>
+            <label
+              *ngIf="passwordInput.invalid && passwordInput.touched"
+              class="label"
+            >
+              <span class="label-text-alt text-error">
+                <ng-container *ngIf="passwordInput.errors?.['required']"
+                  >Password is required</ng-container
+                >
+                <ng-container *ngIf="passwordInput.errors?.['minlength']"
+                  >Password must be at least 8 characters</ng-container
+                >
+              </span>
+            </label>
+          </div>
+
+          <div class="form-control w-full mt-4">
+            <label class="label">
+              <span class="label-text">{{
+                "Auth.RepeatPassword" | translate
+              }}</span>
+            </label>
+            <div class="relative">
+              <input
+                [type]="showRepeatPassword ? 'text' : 'password'"
+                [(ngModel)]="repeatPassword"
+                name="repeatPassword"
+                #repeatPasswordInput="ngModel"
+                placeholder="{{
+                  'Auth.Placeholder.RepeatPassword' | translate
+                }}"
+                class="input input-bordered w-full pr-10"
+                [class.input-error]="
+                  repeatPasswordInput.dirty && password !== repeatPassword
+                "
+                required
+              />
+              <button
+                type="button"
+                class="absolute inset-y-0 right-0 flex items-center px-3 text-gray-500 hover:text-primary"
+                (click)="showRepeatPassword = !showRepeatPassword"
+              >
+                <fa-icon
+                  [icon]="showRepeatPassword ? faEyeSlash : faEye"
+                ></fa-icon>
+              </button>
+            </div>
+            <label
+              *ngIf="repeatPasswordInput.dirty && password !== repeatPassword"
+              class="label"
+            >
+              <span class="label-text-alt text-error"
+                >Passwords don't match</span
+              >
+            </label>
+          </div>
+
+          <div class="form-control mt-6">
+            <button type="submit" class="btn btn-primary w-full">
+              {{ "Auth.SignUp" | translate }}
+            </button>
+          </div>
+        </form>
+
+        <div class="mt-4 text-center">
+          <a routerLink="/login" class="text-primary">
+            {{ "Auth.AlreadyHaveAccount" | translate }}
+          </a>
+        </div>
+
+        <div class="divider">{{ "Auth.OrContinueWith" | translate }}</div>
+
+        <div class="flex justify-center">
+          <button class="btn btn-outline gap-2">
+            <img
+              src="img/icons/google-icon.svg"
+              alt="Google icon"
+              class="h-9 w-9"
+            />
+            {{ "Auth.SignUpWithGoogle" | translate }}
+          </button>
+        </div>
+
+        <div *ngIf="errorMessage" class="alert alert-error mt-4">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="stroke-current shrink-0 h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+            />
+          </svg>
+          <span>{{ errorMessage }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

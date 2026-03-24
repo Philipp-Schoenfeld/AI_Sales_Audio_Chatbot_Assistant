@@ -1,0 +1,144 @@
+<div class="grid grid-cols-12 min-h-screen bg-base-200">
+  <!-- Left side - Branding/Illustration -->
+  <div
+    class="hidden xl:flex xl:col-span-6 flex-col items-center justify-center p-10 pl-46"
+  >
+    <div class="text-7xl font-bold text-primary mb-8 ml-8">
+      Angular Template
+    </div>
+    <p class="text-2xl mb-12 ml-8">To Use for your project</p>
+    <img
+      src="img/AI_and_Dev_fantasy.png"
+      alt="Illustration"
+      class="max-w-2xl ml-8"
+    />
+  </div>
+
+  <!-- Right side - Login Form -->
+  <div
+    class="col-span-12 xl:col-span-6 flex items-center justify-center p-4 md:p-8 xl:pl-4"
+  >
+    <div class="card w-full max-w-md bg-base-100 shadow-xl">
+      <div class="card-body">
+        <div class="text-center mb-6">
+          <h2 class="text-2xl font-bold text-primary">Sign In</h2>
+        </div>
+
+        <form [formGroup]="loginForm" (ngSubmit)="login()">
+          <div class="form-control w-full">
+            <label class="label">
+              <span class="label-text">{{ "Auth.Email" | translate }}</span>
+            </label>
+            <input
+              type="email"
+              formControlName="email"
+              placeholder="{{ 'Auth.Placeholder.Email' | translate }}"
+              class="input input-bordered w-full"
+              [class.input-error]="email?.invalid && email?.touched"
+            />
+            <label *ngIf="email?.invalid && email?.touched" class="label">
+              <span class="label-text-alt text-error">
+                <ng-container *ngIf="email?.errors?.['required']"
+                  >Email is required</ng-container
+                >
+                <ng-container *ngIf="email?.errors?.['email']"
+                  >Please enter a valid email address</ng-container
+                >
+              </span>
+            </label>
+          </div>
+
+          <div class="form-control w-full mt-4">
+            <label class="label">
+              <span class="label-text">{{ "Auth.Password" | translate }}</span>
+            </label>
+            <div class="relative">
+              <input
+                [type]="showPassword ? 'text' : 'password'"
+                formControlName="password"
+                placeholder="{{ 'Auth.Placeholder.Password' | translate }}"
+                class="input input-bordered w-full pr-10"
+                [class.input-error]="password?.invalid && password?.touched"
+              />
+              <button
+                type="button"
+                class="absolute inset-y-0 right-0 flex items-center px-3 text-gray-500 hover:text-primary"
+                (click)="togglePasswordVisibility()"
+              >
+                <fa-icon [icon]="showPassword ? faEyeSlash : faEye"></fa-icon>
+              </button>
+            </div>
+            <label *ngIf="password?.invalid && password?.touched" class="label">
+              <span class="label-text-alt text-error"
+                >Password is required</span
+              >
+            </label>
+          </div>
+
+          <div class="flex items-center justify-between mt-4">
+            <div class="form-control">
+              <label class="label cursor-pointer">
+                <input
+                  type="checkbox"
+                  formControlName="rememberMe"
+                  class="checkbox checkbox-primary mr-2"
+                />
+                <span class="label-text">{{
+                  "Auth.RememberMe" | translate
+                }}</span>
+              </label>
+            </div>
+            <a class="text-primary">{{ "Auth.ForgotPassword" | translate }}</a>
+          </div>
+
+          <div class="form-control mt-6">
+            <button type="submit" class="btn btn-primary w-full">
+              {{ "Auth.SignIn" | translate }}
+            </button>
+          </div>
+        </form>
+
+        <div class="mt-4 text-center">
+          <a routerLink="/register" class="text-primary">{{
+            "Auth.DontHaveAccount" | translate
+          }}</a>
+        </div>
+
+        <div class="divider">
+          {{ "Auth.OrContinueWith" | translate }}
+        </div>
+
+        <div class="flex justify-center">
+          <button class="btn btn-outline gap-2">
+            <img
+              src="img/icons/google-icon.svg"
+              alt="Google icon"
+              class="h-9 w-9"
+            />
+            {{ "Auth.SignInWithGoogle" | translate }}
+          </button>
+        </div>
+
+        <div
+          *ngIf="loginResult$ | async as errorMessage"
+          class="alert alert-error mt-4"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            class="stroke-current shrink-0 h-6 w-6"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M10 14l2-2m0 0l2-2m-2 2l-2-2m2 2l2 2m7-2a9 9 0 11-18 0 9 9 0 0118 0z"
+            />
+          </svg>
+          <span>{{ errorMessage }}</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

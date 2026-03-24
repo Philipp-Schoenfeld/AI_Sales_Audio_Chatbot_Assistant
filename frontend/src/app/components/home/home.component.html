@@ -1,0 +1,288 @@
+<div class="container mx-auto p-6 space-y-12">
+    <div class="hero min-h-96 bg-base-200 rounded-lg">
+        <div class="hero-content text-center">
+            <div class="max-w-md">
+                <h1 class="text-5xl font-bold">{{ 'home.hero.title' | translate }}</h1>
+                <p class="py-6">{{ 'home.hero.subtitle' | translate }}</p>
+                <button class="btn btn-primary">{{ 'home.hero.cta' | translate }}</button>
+            </div>
+        </div>
+    </div>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.buttons' | translate }}</h2>
+        <div class="flex flex-wrap gap-4">
+            <button class="btn btn-primary">{{ 'home.buttons.primary' | translate }}</button>
+            <button class="btn btn-secondary">{{ 'home.buttons.secondary' | translate }}</button>
+            <button class="btn btn-accent">{{ 'home.buttons.accent' | translate }}</button>
+            <button class="btn btn-neutral">{{ 'home.buttons.neutral' | translate }}</button>
+            <button class="btn btn-ghost">{{ 'home.buttons.ghost' | translate }}</button>
+            <button class="btn btn-outline">{{ 'home.buttons.outline' | translate }}</button>
+            <button class="btn btn-disabled" disabled>{{ 'home.buttons.disabled' | translate }}</button>
+            <button class="btn btn-error">{{ 'home.buttons.error' | translate }}</button>
+            <button class="btn btn-success">{{ 'home.buttons.success' | translate }}</button>
+            <button class="btn btn-warning">{{ 'home.buttons.warning' | translate }}</button>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.cards' | translate }}</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <div class="card w-full bg-base-100 shadow-xl">
+                <div class="card-body">
+                    <h3 class="card-title">{{ 'home.cards.basic.title' | translate }}</h3>
+                    <p>{{ 'home.cards.basic.description' | translate }}</p>
+                    <div class="card-actions justify-end">
+                        <button class="btn btn-primary">{{ 'home.cards.basic.action' | translate }}</button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card w-full bg-base-100 shadow-xl">
+                <div class="card-body">
+                    <h3 class="card-title">{{ 'home.cards.actions.title' | translate }}</h3>
+                    <p>{{ 'home.cards.actions.description' | translate }}</p>
+                    <div class="card-actions justify-end">
+                        <button class="btn btn-circle btn-outline">
+                            <fa-icon [icon]="faHeart"></fa-icon>
+                        </button>
+                        <button class="btn btn-circle btn-outline">
+                            <fa-icon [icon]="faShare"></fa-icon>
+                        </button>
+                        <button class="btn btn-primary">
+                            <fa-icon [icon]="faDownload" class="mr-2"></fa-icon>
+                            {{ 'home.cards.actions.download' | translate }}
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card card-compact w-full bg-base-100 shadow-xl">
+                <div class="card-body">
+                    <h3 class="card-title">{{ 'home.cards.compact.title' | translate }}</h3>
+                    <p>{{ 'home.cards.compact.description' | translate }}</p>
+                    <div class="card-actions justify-end">
+                        <button class="btn btn-primary btn-sm">{{ 'home.cards.compact.action' | translate }}</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.alerts' | translate }}</h2>
+        <div class="space-y-4">
+            <div class="alert alert-info">
+                <fa-icon [icon]="faInfoCircle"></fa-icon>
+                <span>{{ 'home.alerts.info' | translate }}</span>
+            </div>
+            <div class="alert alert-success">
+                <fa-icon [icon]="faCheckCircle"></fa-icon>
+                <span>{{ 'home.alerts.success' | translate }}</span>
+            </div>
+            <div class="alert alert-warning">
+                <fa-icon [icon]="faExclamationTriangle"></fa-icon>
+                <span>{{ 'home.alerts.warning' | translate }}</span>
+            </div>
+            <div class="alert alert-error">
+                <fa-icon [icon]="faExclamationTriangle"></fa-icon>
+                <span>{{ 'home.alerts.error' | translate }}</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.badges' | translate }}</h2>
+        <div class="flex flex-wrap gap-4">
+            <div class="badge badge-primary">{{ 'home.badges.primary' | translate }}</div>
+            <div class="badge badge-secondary">{{ 'home.badges.secondary' | translate }}</div>
+            <div class="badge badge-accent">{{ 'home.badges.accent' | translate }}</div>
+            <div class="badge badge-neutral">{{ 'home.badges.neutral' | translate }}</div>
+            <div class="badge badge-ghost">{{ 'home.badges.ghost' | translate }}</div>
+            <div class="badge badge-outline">{{ 'home.badges.outline' | translate }}</div>
+            <div class="badge badge-lg">{{ 'home.badges.large' | translate }}</div>
+            <div class="badge badge-sm">{{ 'home.badges.small' | translate }}</div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.progress' | translate }}</h2>
+        <div class="space-y-4">
+            <div>
+                <div class="flex justify-between mb-1">
+                    <span class="text-base font-medium">{{ 'home.progress.default' | translate }}</span>
+                    <span class="text-sm">{{ progressValue }}%</span>
+                </div>
+                <progress class="progress progress-primary w-full" [value]="progressValue" max="100"></progress>
+            </div>
+            <progress class="progress progress-secondary w-full" value="40" max="100"></progress>
+            <progress class="progress progress-accent w-full" value="70" max="100"></progress>
+            <progress class="progress progress-error w-full" value="90" max="100"></progress>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.tabs' | translate }}</h2>
+        <div class="tabs tabs-boxed">
+            <a class="tab" [class.tab-active]="selectedTab === 0" (click)="selectTab(0)">
+                {{ 'home.tabs.first' | translate }}
+            </a>
+            <a class="tab" [class.tab-active]="selectedTab === 1" (click)="selectTab(1)">
+                {{ 'home.tabs.second' | translate }}
+            </a>
+            <a class="tab" [class.tab-active]="selectedTab === 2" (click)="selectTab(2)">
+                {{ 'home.tabs.third' | translate }}
+            </a>
+        </div>
+        <div class="mt-4 p-4 bg-base-200 rounded-lg">
+            <div *ngIf="selectedTab === 0">
+                <h3 class="text-xl font-bold">{{ 'home.tabs.content.first.title' | translate }}</h3>
+                <p>{{ 'home.tabs.content.first.description' | translate }}</p>
+            </div>
+            <div *ngIf="selectedTab === 1">
+                <h3 class="text-xl font-bold">{{ 'home.tabs.content.second.title' | translate }}</h3>
+                <p>{{ 'home.tabs.content.second.description' | translate }}</p>
+            </div>
+            <div *ngIf="selectedTab === 2">
+                <h3 class="text-xl font-bold">{{ 'home.tabs.content.third.title' | translate }}</h3>
+                <p>{{ 'home.tabs.content.third.description' | translate }}</p>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.forms' | translate }}</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="space-y-4">
+                <div class="form-control w-full">
+                    <label class="label">
+                        <span class="label-text">{{ 'home.forms.input.label' | translate }}</span>
+                    </label>
+                    <input type="text" [placeholder]="'home.forms.input.placeholder' | translate"
+                        class="input input-bordered w-full" />
+                </div>
+
+                <div class="form-control w-full">
+                    <label class="label">
+                        <span class="label-text">{{ 'home.forms.select.label' | translate }}</span>
+                    </label>
+                    <select class="select select-bordered w-full mx-2" (change)="onSelectChange($event)">
+                        <option disabled selected>{{ 'home.forms.select.placeholder' | translate }}</option>
+                        <option value="option1">{{ 'home.forms.select.option1' | translate }}</option>
+                        <option value="option2">{{ 'home.forms.select.option2' | translate }}</option>
+                        <option value="option3">{{ 'home.forms.select.option3' | translate }}</option>
+                    </select>
+                </div>
+
+                <div class="form-control w-full">
+                    <label class="label">
+                        <span class="label-text">{{ 'home.forms.textarea.label' | translate }}</span>
+                    </label>
+                    <div class="flex justifiy-start mt-2">
+                        <textarea class="textarea textarea-bordered h-24"
+                            [placeholder]="'home.forms.textarea.placeholder' | translate"></textarea>
+                    </div>
+                </div>
+            </div>
+
+            <div class="space-y-4">
+                <div class="form-control">
+                    <label class="label cursor-pointer">
+                        <span class="label-text">{{ 'home.forms.checkbox.label' | translate }}</span>
+                        <input type="checkbox" class="checkbox checkbox-primary" [(ngModel)]="isChecked" />
+                    </label>
+                </div>
+
+                <div class="form-control">
+                    <label class="label">
+                        <span class="label-text">{{ 'home.forms.radio.label' | translate }}</span>
+                    </label>
+                    <div class="space-y-2">
+                        <label class="label cursor-pointer justify-start">
+                            <input type="radio" name="radio-option" class="radio radio-primary mr-2" value="option1"
+                                [(ngModel)]="radioValue" />
+                            <span class="label-text">{{ 'home.forms.radio.option1' | translate }}</span>
+                        </label>
+                        <label class="label cursor-pointer justify-start">
+                            <input type="radio" name="radio-option" class="radio radio-primary mr-2" value="option2"
+                                [(ngModel)]="radioValue" />
+                            <span class="label-text">{{ 'home.forms.radio.option2' | translate }}</span>
+                        </label>
+                    </div>
+                </div>
+
+                <div class="form-control w-full">
+                    <label class="label">
+                        <span class="label-text">{{ 'home.forms.range.label' | translate }}</span>
+                    </label>
+                    <input type="range" min="0" max="100" [(ngModel)]="rangeValue" class="range range-primary" />
+                    <div class="flex justify-between text-xs px-2">
+                        <span>0</span>
+                        <span>50</span>
+                        <span>100</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.table' | translate }}</h2>
+        <div class="overflow-x-auto">
+            <table class="table table-zebra w-full">
+                <thead>
+                    <tr>
+                        <th>{{ 'home.table.headers.id' | translate }}</th>
+                        <th>{{ 'home.table.headers.name' | translate }}</th>
+                        <th>{{ 'home.table.headers.email' | translate }}</th>
+                        <th>{{ 'home.table.headers.role' | translate }}</th>
+                        <th>{{ 'home.table.headers.actions' | translate }}</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr *ngFor="let item of tableData">
+                        <td>{{ item.id }}</td>
+                        <td>{{ item.name }}</td>
+                        <td>{{ item.email }}</td>
+                        <td>
+                            <div class="badge badge-outline">{{ item.role }}</div>
+                        </td>
+                        <td>
+                            <button class="btn btn-ghost btn-xs">{{ 'home.table.actions.edit' | translate }}</button>
+                            <button class="btn btn-error btn-xs ml-2">{{ 'home.table.actions.delete' | translate
+                                }}</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.modal' | translate }}</h2>
+        <button class="btn btn-primary" (click)="openModal()">{{ 'home.modal.trigger' | translate }}</button>
+
+        <div class="modal" [class.modal-open]="isModalOpen">
+            <div class="modal-box">
+                <h3 class="font-bold text-lg">{{ 'home.modal.title' | translate }}</h3>
+                <p class="py-4">{{ 'home.modal.content' | translate }}</p>
+                <div class="modal-action">
+                    <button class="btn" (click)="closeModal()">{{ 'home.modal.close' | translate }}</button>
+                    <button class="btn btn-primary" (click)="closeModal()">{{ 'home.modal.confirm' | translate
+                        }}</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h2 class="text-3xl font-bold mb-6">{{ 'home.sections.rating' | translate }}</h2>
+        <div class="rating rating-lg">
+            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" checked />
+            <input type="radio" name="rating-2" class="mask mask-star-2 bg-orange-400" />
+        </div>
+    </section>
+</div>
