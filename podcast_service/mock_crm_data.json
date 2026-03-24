@@ -1,0 +1,51 @@
+{
+  "buyer_12345": {
+    "id": "buyer_12345",
+    "personal_details": {
+      "first_name": "Thomas",
+      "last_name": "Müller",
+      "age": 34,
+      "marital_status": "Verheiratet, 2 kleine Kinder",
+      "location": "München, Deutschland (Derzeit zur Miete in einer 3-Zimmer-Wohnung)"
+    },
+    "professional_details": {
+      "occupation": "Senior Software Engineer bei AutoTech GmbH",
+      "employment_status": "Unbefristet (Seit 6 Jahren angestellt)",
+      "annual_household_income": "125.000 EUR",
+      "partner_occupation": "Teilzeit-Lehrerin"
+    },
+    "financial_status": {
+      "current_savings": 45000,
+      "existing_debts": "Autokredit: 12.000 EUR Restbetrag bei 3,5% Zinsen",
+      "monthly_savings_capacity": "1.500 EUR",
+      "risk_tolerance": "Niedrig bis Mittel (Bevorzugt feste, planbare Zinssätze)"
+    },
+    "property_goals": {
+      "objective": "Kauf eines freistehenden Einfamilienhauses im Münchner Umland (Dachau oder Freising)",
+      "estimated_property_value": "750.000 EUR bis 850.000 EUR",
+      "target_purchase_timeline": "Innerhalb von 3 bis 5 Jahren",
+      "key_preferences": [
+        "Energieeffizienzklasse A oder B (KfW 40/55 Standard)",
+        "Mindestens 120 m² Wohnfläche",
+        "Nähe zu guten Schulen und öffentlichem Nahverkehr"
+      ]
+    },
+    "sales_context": {
+      "competitor_mentions": [
+        "Sparkasse (Dort seit 15 Jahren sein Girokonto)",
+        "Interhyp (Online-Broker - hat kürzlich Raten auf deren Website geprüft)"
+      ],
+      "pain_points": [
+        "Besorgt über die Volatilität der EZB-Zinssätze",
+        "Extrem verwirrt durch den komplizierten Antragsprozess für staatliche Fördermittel (KfW)",
+        "Zögerlich bei langfristigen Verträgen ohne Verständnis für Sondertilgungsmöglichkeiten"
+      ],
+      "engagement_history": [
+        "15.01.2026: Unseren 'Leitfaden für Erstkäufer PDF' heruntergeladen",
+        "28.02.2026: Am Online-Webinar 'Sicherung staatlicher Zuschüsse 2026' teilgenommen",
+        "20.03.2026: Support angerufen, um nach Sondertilgungsoptionen bei Bausparverträgen zu fragen"
+      ],
+      "recommended_strategy": "Konzentriere dich auf die absolute Sicherheit fester Zinssätze durch einen Bausparvertrag, angesichts seiner geringen Risiko-Toleranz. Betone stark, dass wir ein komplettes 'Rundum-sorglos'-Paket für die Navigation durch KfW- und Riester-Förderungen anbieten, was seine Verwirrung direkt löst und ihm Zeit spart. Erinnere ihn daran, dass Online-Broker wie Interhyp diesen persönlichen Fördermittel-Service nicht bieten."
+    }
+  }
+}

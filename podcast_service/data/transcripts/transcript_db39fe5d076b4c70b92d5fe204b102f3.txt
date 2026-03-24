@@ -1,0 +1,64 @@
+(scratchpad) The user wants a podcast-style conversation for 'Sales Prep: Meeting with buyer_12345'.
+I need to generate a professional, actionable, strategic, analytical, and coaching dialogue between two experts on Bausparen sales strategy.
+The conversation needs to cover specific points from the provided client dossier:
+1.  Client Background & Financial Situation: Thomas Müller, 34, married, 2 young children, renting in Munich. Senior Software Engineer at AutoTech GmbH. Annual household income €125,000. Savings €45,000, monthly savings capacity €1,500. Low to medium risk tolerance, prefers fixed rates.
+2.  Property Goals & Timeline: Detached family home in Munich suburbs (Dachau/Freising) within 3-5 years. Prefers energy efficiency class A/B (KfW 40/55), min 120 sqm, near schools/public transport.
+3.  Pain Points & Competitors:
+       Competitors: Sparkasse (long-term banking relationship), Interhyp (online broker, checked rates).
+       Pain Points: Worried about ECB interest rate volatility, confused by KfW subsidy application, hesitant about long-term contracts without early repayment clarity.
+4.  Recommended Sales Strategy: This is CRITICAL.
+       Emphasize absolute security of fixed interest rates via Bausparvertrag (addresses risk tolerance, rate volatility worry).
+       Highlight 'Done-For-You' support package for KfW/Riester subsidies (addresses confusion, saves time).
+       Differentiate from online brokers (Interhyp) who don't offer personalized subsidy service.
+Guidelines Check:
+   TTS-Optimized Podcast: Yes, I will use TTS markup and ensure natural flow, short turns, emotional context, prosody, and natural traits (filler words, stuttering).
+   Professional, Actionable, Strategic, Analytical, Coaching: Yes, the dialogue will be tailored to this.
+   Discussing Specific Input Content: Absolutely, I will stick to the client dossier.
+   No "This image describes..." or "The two images are interesting": Not applicable as the input is text.
+   Person1 & Person2 Identifiers: Yes.
+   No scratchpad in output: Yes.
+   Natural, Professional, Actionable... dialogue: Yes.
+   Roles: Person1 as Senior Bausparen Sales Strategist, Person2 as Data & Insight Analyst. They won't introduce themselves.
+   Topic Exploration: Covered above.
+   Dialogue Structure: Intro, detailed discussion of client, goals, pain points, competitors, and then the critical sales strategy, ending with a goodbye message.
+   Start with "Welcome to Sales Prep: Meeting with buyer_12345 - Your comprehensive Gemini-powered briefing.": Yes.
+   End with Person1 saying goodbye: Yes.
+   Style: Professional, Actionable, Strategic, Analytical, Coaching.
+   Engagement Techniques: Rhetorical questions, back-and-forth banter, one respectful challenge/critique.
+   Information Accuracy: All from the dossier.
+   Natural Language, TTS-friendly: Yes, with advanced markup.
+   Prosody Adjustment: Yes, with markup for pitch, rate, volume.
+   Natural Traits (filler words, stuttering, verbal feedback): Yes, especially for Person1.
+   Emotional Context: Appropriate to a sales prep session – urgency, confidence, strategic.
+   Pause Insertion: Avoid or keep very short if used.
+   TTS Tags: No `` or ``.
+   Punctuation Emphasis: Yes.
+   Voice Characterization: Implicit through dialogue and markup.
+   InputTextAdherence: Strict.
+   FactChecking: Ensure all points are from the dossier.
+   Metacognition: I will review for all these points.
+   Refinement: Strive for clarity, accuracy, and TTS optimization.
+   Length: Aim for 2-3 minutes of speaking time (very long conversation, short turns).
+   Language: English.
+Mental Sandbox Simulation:
+   Opening: Person1 greets the audience, sets the stage for Thomas Müller's briefing.
+   Client Background: Person2 starts with demographic and financial facts – Müller's age, family, occupation, income, savings, risk tolerance.
+   Property Goals: Person1 then elaborates on the desired detached home, location (Munich suburbs), size, energy efficiency, timeline.
+   Pain Points & Competitors: Person2 dives into the competitors (Sparkasse, Interhyp) and Müller's worries (ECB rates, KfW confusion, early repayment). Person1 might express understanding or emphasize the depth of these worries.
+   Recent Engagement: Briefly mention the PDF download, webinar, and support call as context for his concerns.
+   Sales Strategy (CORE): This needs to be the longest and most detailed part.
+       Person1: "Alright, the critical piece here is the recommended sales strategy. How do we really hit home?"
+       Person2: "It's all about fixed interest rates, right? Given his low to medium risk tolerance."
+       Person1: "Exactly. That's our anchor. And then the subsidy support. This is where we truly shine."
+       Person2: "The 'Done-For-You' package for KfW and Riester. That's a direct solution to his confusion."
+       Person1: "And crucially, differentiating from Interhyp. They simply do not offer this personalized service. We need to underscore that distinction."
+       Person2 might challenge slightly: "But isn't Sparkasse's long-standing relationship a big hurdle?"
+       Person1: "A valid point, but Sparkasse might not specialize in the 'done-for-you' subsidy navigation quite like we do. We need to frame it as a comprehensive solution, not just a product."
+   Closing: Person1 summarizes the strategic focus and thanks the audience.
+TTS Markup Strategy:
+   Use `` tags for `rate`, `pitch`, `volume` to add dynamics.
+   Short sentences, natural pauses implied by punctuation.
+   Filler words (`um`, `uh`, `you know`).
+   Back-and-forth, almost overlapping style.
+   Emotional cues: ``, ``, ``. I'll try to integrate these more subtly into the language itself rather than explicit tags, as the prompt specifies against using `` tags. So, I will use descriptive verbs or adverbs that imply emotion rather than explicit tags.
+Let's start drafting the conversation.
